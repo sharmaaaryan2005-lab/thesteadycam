@@ -1,0 +1,6 @@
+{
+  "name": "The Steadycam",
+  "description": "A video content studio for small Delhi brands and creators. Reels that actually sell, starting with your first Reel at ₹999.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
